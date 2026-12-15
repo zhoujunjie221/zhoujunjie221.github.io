@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /about/
+Disallow: /vendors/
+Disallow: /fonts/
+Sitemap: https://gotospace.cn/sitemap.xml
